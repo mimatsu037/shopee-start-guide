@@ -1,0 +1,11 @@
+.shopee-guide .picture-flow{margin:1rem 0 1.1rem;padding:clamp(.45rem,2vw,1.2rem) clamp(.35rem,2vw,1.25rem) .9rem;background:#fff9f2;border:1px solid #eddacf;border-radius:18px}
+.shopee-guide .picture-flow ol{display:grid;grid-template-columns:minmax(0,1fr) .23fr minmax(0,1fr) .23fr minmax(0,1fr);align-items:start;margin:0;padding:0;list-style:none;gap:0}
+.shopee-guide .picture-flow li{min-width:0;margin:0;padding:0;list-style:none;text-align:center}
+.shopee-guide .picture-flow svg{width:100%;max-width:155px;height:auto;display:block;margin:auto}
+.shopee-guide .picture-flow b{display:block;color:#55362b;font-size:clamp(.74rem,3.65vw,1.03rem);letter-spacing:0;line-height:1.4;white-space:nowrap}
+.shopee-guide .picture-flow .flow-arrow{font-size:clamp(1.06rem,4.8vw,2rem);font-weight:850;align-self:center;padding-bottom:.7em;color:#a85944}
+.shopee-guide .wide-photo{margin:1rem 0 1.15rem;padding:0;max-width:none;width:100%;overflow:hidden;border-radius:16px;background:#f5eee6}
+.shopee-guide .wide-photo img{display:block;width:100%;max-width:none;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:0;margin:0;filter:none;opacity:1}
+.shopee-guide .visual-note{font-size:.77rem;color:#624c40;margin-top:-.65rem!important}
+.shopee-guide :where(p,h2){text-wrap:pretty;line-break:strict;overflow-wrap:normal}
+@supports(word-break:auto-phrase){.shopee-guide :where(p,h2){word-break:auto-phrase}}

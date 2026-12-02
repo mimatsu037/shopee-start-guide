@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+<meta content="#fff8f3" name="theme-color">
+<meta content="商品探し・利益の試算・出品・発送を順番に進めるShopeeの入門ガイド。" name="description">
+<title>Shopee海外販売 5ステップ実践ノート</title>
+<link href="style.css" rel="stylesheet">
+<style>
+/* Keep the original brushstroke signature and place the live title directly on the scene. */
+.restored-panel{text-align:center}
+.restored-panel>p,.honest-restored p{line-height:1.75;margin:12px 0}
+.restored-box{padding:14px;margin:16px 0;border:1px solid #e5c8b9;border-radius:14px;background:#fff8f2;color:#493e3c}
+.restored-box p+p{margin-top:9px}
+.legacy-types{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.legacy-types article{text-align:left;margin-block:8px}
+.legacy-types article:nth-child(2){background:#fcece4}
+.legacy-types ul{padding-left:1.25em;margin:8px 0;font-size:.95rem}
+.legacy-types li+li{margin-top:6px}
+.legacy-rates{margin:8px 0;display:grid;gap:8px}
+.legacy-rates>div{border-radius:8px;background:white;padding:7px}
+.legacy-rates dt{font-weight:750}
+.legacy-rates dd{margin:0;color:#874236;font-weight:900}
+.benefit-list.legacy-chapters li{padding-left:0}
+.benefit-list.legacy-chapters li::before{content:none}
+.honest-restored{background:#493e3c;color:#fff4eb}
+.honest-restored h2{text-align:center}
+.honest-questions{padding:12px 16px;background:#5f4f49;border-radius:12px;list-style:none}
+.honest-questions li+li{margin-top:6px}
+.final-line-button{display:grid;gap:2px;max-width:30rem;margin:18px auto 0;padding:12px;color:#fff;background:#13713f;border-radius:14px;text-decoration:none}
+.final-line-button span{font-size:.82rem}
+.final-offer{padding-bottom:4rem}
+@media(max-width:480px){.legacy-types{grid-template-columns:1fr;gap:0}}
+
+/* Match the reference offer's measured type scale; keep higher text contrast. */
+.benefits.restored-panel .book-kicker,.benefits.restored-panel .book-invite{font-size:.625rem;line-height:1.5}
+.benefits.restored-panel .book-kicker{font-weight:700}
+.benefits.restored-panel h2{font-size:1.125rem;font-weight:800;line-height:1.375}
+.benefits.restored-panel .legacy-chapters h3,.benefits.restored-panel .legacy-chapters li,.benefits.restored-panel .after h3{font-size:.75rem;font-weight:700;line-height:1.5}
+.benefits.restored-panel .book-summary{font-size:.6875rem;line-height:1.625}
+.benefits.restored-panel .after p,.benefits.restored-panel .note{font-size:.625rem;line-height:1.625}
+.benefits.restored-panel .book-support-tag,.final-line-button span{font-size:.5625rem;line-height:1.5}
+.benefits.restored-panel .book-support-tag,.final-line-button strong{font-weight:800}
+.final-line-button strong{font-size:.75rem;line-height:1.5}
+.benefits.restored-panel .book-invite,.benefits.restored-panel .book-summary,.benefits.restored-panel .after p,.benefits.restored-panel .note{color:#5c4941}
+.aid-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;list-style:none;padding:0!important;margin:9px 0;color:#703f35}
+.aid-flow li{display:grid;justify-items:center;align-content:start;gap:4px;position:relative;text-align:center;padding:7px 3px;border-radius:9px;background:#f9e8da;font-size:.8rem;font-weight:700;line-height:1.25}
+.aid-flow li+li{margin-top:0}
+.aid-flow li+li::before{content:"›";position:absolute;top:50%;left:-6px;transform:translateY(-50%);font-weight:900;color:#925248}
+.legacy-types article:nth-child(2) .aid-flow li{background:#f4ded4}
+.aid-flow svg,.legacy-chapters svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.honest-flow li{background:#fff0e2}
+.benefit-list.legacy-chapters li{display:grid;grid-template-columns:25px minmax(0,1fr);gap:8px;align-items:center;padding:5px 2px}
+.legacy-chapters svg{color:#864234;background:#f8e7db;border-radius:8px;padding:3px;width:24px;height:24px}
+@media(min-width:481px) and (max-width:565px){.aid-flow li{font-size:.75rem}}
+.opus-panel h2{line-height:1.45}.opus-panel>p{margin:.8rem 0}.opus-list{display:grid;gap:.6rem;text-align:left;list-style:none;padding:0}.opus-list li{background:#fff6ef;border:1px solid #efd8cc;padding:.65em .8em;border-radius:10px}.opus-list li::before{content:"✓";color:#a4473f;font-weight:900;margin-right:.5em}.opus-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0;list-style:none;margin:1rem 0}.opus-flow li{text-align:center;background:#f9e8da;border-radius:11px;color:#703f35;padding:.6em .32em;line-height:1.35;font-size:.78rem;font-weight:700}.opus-flow b{display:block;letter-spacing:.08em;color:#a4473f;margin-bottom:.35em}.opus-types article h3{margin-bottom:.5em}.opus-types strong{display:block;margin-top:.5em;color:#8d4537;font-size:.9rem}.opus-stack{display:grid;gap:13px;margin-top:1rem}.opus-card{display:grid;grid-template-columns:2.4rem 1fr;gap:.7rem;border:1px solid #eed7cc;border-radius:14px;background:#fff9f4;padding:.9rem;color:#493e3c}.opus-card h3,.opus-facts h3{font-size:1rem;color:#834437;line-height:1.4}.opus-card p+ p{margin-top:.5em}.opus-number{align-self:start;background:#a4473f;color:#fff;width:2.2rem;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;font-size:.8rem;letter-spacing:.08em;font-weight:900}.opus-facts>a,.opus-facts p a{text-decoration:underline}.opus-note{color:#7a493e;font-size:.9em}.opus-copy{margin-top:1rem;border:1px solid #e8c9bb;border-radius:14px;padding:.9rem;background:#fffaf6}.opus-copy pre{white-space:pre-wrap;font:inherit;font-size:.91rem;line-height:1.62;background:#faece3;border-radius:9px;padding:.8rem;margin:.5rem 0}.opus-button{border:0;border-radius:8px;background:#a4473f;color:#fff;font-weight:800;padding:.52rem .92rem}.opus-panel fieldset label{display:flex;gap:.55rem;align-items:baseline;line-height:1.45}.opus-panel fieldset input{flex:none}.opus-panel details summary{color:inherit}.opus-panel a{text-underline-offset:.2em}
+
+.guide-graphic{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(0,1fr);gap:.65rem;margin:1.1rem 0}
+.guide-graphic li{font-size:.875rem;padding:.65rem .16rem;min-width:0;overflow-wrap:anywhere}
+.guide-graphic li+li::before{left:-.64rem}
+.guide-graphic svg{width:30px;height:30px}
+.visual-step p{font-size:1rem;line-height:1.7;margin:.65rem 0}
+.visual-step h2{line-height:1.35;margin:.2rem 0 .65rem}
+.visual-step h3{font-size:1.03rem;line-height:1.45;margin:0 0 .55rem}
+.guide-box{padding:1rem;margin:.85rem 0;border:1px solid #e5c8b9;border-radius:14px;background:#fff7f1}
+.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+.rule-grid>div{background:#fff;border-radius:10px;padding:.65rem;border:1px solid #edded4}
+.rule-grid b{color:#814235;line-height:1.4;font-size:.96rem;display:block}
+.rule-grid p{margin:.28rem 0 0;font-size:.89rem;line-height:1.55}
+.ratio-demo{display:flex;align-items:center;justify-content:center;gap:.8rem;text-align:center;color:#793e32;font-weight:700}
+.ratio-demo span:not([aria-hidden]){background:#f0d7c9;display:grid;place-content:center;border-radius:.55rem;padding:.3rem .55rem}
+.wide-demo{width:46%;aspect-ratio:16/9}.tall-demo{width:min(31%,80px);aspect-ratio:9/16}.ratio-demo b{display:block;font-size:1.2rem}
+.ypp{text-align:center}.ypp>b,.ypp>span{display:block;margin-bottom:.45rem}
+.tool-cta{display:flex;width:fit-content;min-height:48px;align-items:center;justify-content:center;margin:.85rem auto .2rem;padding:.7rem 1.25rem;border-radius:12px;background:#873e35;color:#fff;font-weight:800;text-decoration:none;text-align:center;box-shadow:0 3px 0 #683029}
+.tool-cta:focus-visible{outline:3px solid #301d18;outline-offset:3px}
+.faq-guide details{border:1px solid #e5c8b9;border-radius:11px;padding:.65rem .8rem;margin:.65rem 0;background:#fff9f5}
+.faq-guide summary{font-weight:750;font-size:1rem;cursor:pointer}
+@media(max-width:390px){.guide-graphic{gap:.45rem}.guide-graphic li+li::before{left:-.44rem}.guide-graphic li{font-size:.8rem}.guide-graphic svg{width:24px;height:24px}}
+/* Mobile editorial measure and illustrated explanations. */
+.rules-stack{display:grid;gap:.7rem}
+.rule-card{background:#fff;border:1px solid #eddbd0;border-radius:12px;padding:.7rem .8rem}
+.rule-card h4{display:flex;align-items:center;gap:.55rem;margin:0;font-size:1.02rem;color:#793c31}
+.rule-card svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.8;flex:none}
+.rule-card:nth-child(3){background:#fff5f3}.rule-card ul{margin:.4rem 0 .2rem;padding-left:1.25rem}
+.rule-card li{font-size:.91rem;line-height:1.55;margin-block:.27rem}
+.remove-rule{margin:.65rem 0 0;padding:.5rem .65rem;background:#f6e6df;border-radius:10px}.remove-rule p{font-size:.91rem;margin:0}
+.fork-chart{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.fork-chart article{background:#fff;border-radius:10px;padding:.6rem;border:1px solid #eddbd0}
+.fork-chart b,.fork-chart strong{display:block;color:#793c31;line-height:1.35}
+.fork-chart b{font-size:.88rem}.fork-chart strong{font-size:.88rem;margin:.4rem 0;border-bottom:1px solid #e7d4c7;padding-bottom:.35rem}
+.fork-chart p,.visual-step p.under-diagram{font-size:.875rem;line-height:1.58}
+.review-diagram{margin-inline:0}.review-diagram figcaption{font-weight:750;color:#793c31;margin-bottom:.65rem}
+.review-map{display:grid;grid-template-columns:minmax(58px,23%) 1fr;gap:.5rem;align-items:center}
+.screen-demo{aspect-ratio:9/16;padding:5px;border:2px solid #9c5d4b;border-radius:12px;background:#f5e0d6}
+.screen-demo svg{width:100%;height:100%;fill:none;stroke:#9c5d4b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.review-map ol{margin:0;padding:0;list-style:none;display:grid;gap:.4rem;counter-reset:fig}
+.review-map li{position:relative;padding-left:1.4rem;counter-increment:fig;font-size:.88rem;line-height:1.52}
+.review-map li::before{content:counter(fig);position:absolute;left:0;top:.13rem;border-radius:50%;width:1rem;height:1rem;text-align:center;font-size:.67rem;font-weight:800;background:#985848;color:#fff}
+.review-map b,.review-map span{display:block}.review-map b{color:#793c31}
+.jp-unit{display:inline-block;max-width:100%;white-space:nowrap;vertical-align:baseline}
+@media(max-width:420px){.visual-step,.holo-example{padding-inline:.75rem}.guide-graphic li{overflow-wrap:normal}.fork-chart article{padding:.5rem .4rem}}
+@supports (word-break:auto-phrase){h2,h3,h4,summary,p,li{word-break:auto-phrase}}
+
+.soft-line{display:inline-block;white-space:nowrap}
+.edited-worries li p{min-width:0}
+@media(max-width:410px){.edited-worries li p{font-size:.91rem}.edited-worries>p{font-size:.86rem}}
+@media(max-width:340px){.soft-line{white-space:normal;word-break:normal}}
+.guide-illustration{margin:.9rem 0;background:#fbede3;border:1px solid #e9d3c7;border-radius:15px;padding:.85rem .65rem;text-align:center;color:#623d32}
+.guide-illustration figcaption{font-weight:800;font-size:1rem;margin-bottom:.5rem}
+.art-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;list-style:none;padding:0;margin:0}
+.art-steps li{display:grid;justify-items:center;align-content:start;line-height:1.35;min-width:0}
+.art-steps .mini-art{width:100%;max-width:101px;height:auto;display:block}
+.art-steps b{font-size:.8rem;line-height:1.25;color:#4d2f26}
+.art-steps small{margin-top:.25em;font-size:.72rem;color:#624539}
+.ratio-picture>.mini-art{width:min(100%,26rem);height:auto;display:block;margin:auto}
+.ratio-keys{display:flex;justify-content:space-around;font-size:.82rem}
+.visual-step p.quiet{font-size:.89rem;line-height:1.55}
+.gate-track{display:grid;grid-template-columns:1fr 1.18fr 1fr;align-items:center;gap:.35rem;position:relative}
+.gate-track::before{content:"";position:absolute;top:48%;left:14%;right:14%;border-top:2px dashed #b48270}
+.gate-track div{position:relative;z-index:1;padding:.4rem .2rem;border-radius:.75rem;background:#fff7f1}
+.gate-track span{display:block;font-size:1.6rem;color:#7a4839;line-height:1.25}
+.gate-track b{font-size:.85rem;white-space:nowrap}
+.gate-track .gate-door{border:2px solid #66917c;background:#f0f7ed}
+.gate-door span{color:#48755c}
+.quickfacts [data-icon]::before{content:attr(data-icon);display:grid;width:1.75rem;aspect-ratio:1;place-items:center;border-radius:50%;margin-bottom:.28rem;background:#f5ded0;color:#673e34;font-weight:900}
+.holo-example{font-variant-east-asian:normal;letter-spacing:0}
+.holo-example li{padding-left:0;word-break:auto-phrase}
+.holo-example .soft-line{max-width:100%}
+@media(max-width:420px){.rule-card{padding:.6rem .55rem}.rule-card li{font-size:.86rem}}
+.honest-story .honest-amount{display:block;color:#843d32}
+@media (max-width:560px){
+.honest-story{padding-inline:.85rem}
+.honest-story p{font-size:clamp(.79rem,3.65vw,1rem);line-height:1.85}
+.honest-story p>span,.honest-story p strong span{display:block}
+.honest-story p strong{display:block}.honest-story p b{font-weight:700}
+.honest-story .honest-amount{font-size:1.1em;font-weight:850}
+}</style><link href="theme.css" rel="stylesheet"><meta content="noindex" name="robots"><link href="upwork.css" rel="stylesheet"><style>.field{display:grid;gap:4px;min-width:0;font-size:.92rem;font-weight:650}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.field input{min-width:0;width:100%;border:1px solid #ba9788;background:white;border-radius:8px;min-height:42px;padding:5px 8px;color:var(--ink);font:inherit;font-size:16px}.results{background:#f4e1d5;border-radius:11px;display:grid;gap:3px;padding:14px 16px;margin:12px 0}.results strong{color:#703531;font-size:1.18rem}
+#profit #calcform{margin:1em 0}#profit #calcform input{color:#42302d;border-color:#ba9788}
+#profit .secondary{border:1px solid #d9b8a6;border-radius:9px;background:#fffaf5;padding:8px 12px;min-height:44px;color:#874236}
+#profit #calcform .results{margin-block:14px}
+.shopee-guide .section>p{margin-block:.65rem}
+.shopee-guide .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;margin:.8em 0}
+.shopee-guide .tile{padding:8px;background:#f8e9df;border-radius:10px;min-width:0;font-size:.88rem}
+.shopee-guide .tile strong{display:block;color:#854333}.shopee-guide .icon{width:22px;height:22px;fill:none;stroke:#854333;stroke-width:1.7;display:block}
+.shopee-guide .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:1em 0}
+.shopee-guide .cards>div{background:#fffaf7;border:1px solid #ecd4c8;border-radius:10px;padding:12px}
+.shopee-guide .hint{border-left:4px solid #b87560;background:#fae9dd;border-radius:8px;padding:10px 12px}
+.shopee-guide .check label{display:flex;align-items:baseline;gap:.55em;margin:.6em 0}
+.shopee-guide .check input{accent-color:#854333}
+.shopee-guide .copy{white-space:nowrap;min-height:44px}
+.shopee-guide .foot{font-size:.88rem;color:#654d43}
+.shopee-guide .calc-example{font-weight:750}
+@media(max-width:440px){.shopee-guide .cards{grid-template-columns:1fr}}
+</style><style>
+:where(.shopee-guide,.story-card) p{line-break:strict;overflow-wrap:break-word}
+@supports(word-break:auto-phrase){.shopee-guide :where(p,li,h2,strong,small),.story-card p{word-break:auto-phrase}}
+.shopee-guide .map{background:#fff8f3;border:1px solid #ead0c2;border-radius:16px;padding:14px}
+.map figcaption,.equation figcaption{font-weight:800;color:#7b4436;font-size:1rem;margin:0 0 10px}
+.map ol{margin:0;padding:0;list-style:none;display:grid;gap:13px}
+.map li{list-style:none;position:relative;display:flex;align-items:center;gap:10px;background:#f4e1d6;border-radius:11px;padding:8px 10px;margin:0}
+.map li:not(:last-child)::after{content:"";position:absolute;bottom:-13px;left:26px;height:13px;border-left:2px solid #b5735c}
+.map svg{width:34px;height:34px;flex:none;background:#fff8f0;border-radius:9px;padding:4px;fill:none;stroke:#9b4f3e;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.map strong,.map small{display:block;line-height:1.45}.map small{font-size:.88rem;color:#65483d}
+.shopee-guide .equation{padding:15px;background:#fff5ef;border:1px solid #ead0c2;border-radius:16px}
+.equation div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1.2fr);gap:4px;align-items:center;text-align:center}
+.equation span{border-radius:8px;background:white;padding:8px 2px;font-size:.72rem;font-weight:700;line-height:1.3}
+.equation b{display:block;font-size:1.06rem;margin-top:5px}.equation .answer{background:#8b4a39;color:white}.equation small{font-size:.74rem;color:#6d5149}
+.shopee-guide .realshot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px;background:#f6e7dd;border-radius:15px;overflow:hidden;margin:16px 0}
+.shopee-guide .realshot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 42%}
+.shopee-guide .realshot figcaption{padding-right:13px;color:#6a4539;font-size:.9rem;font-weight:650;line-height:1.6}
+.exampleline{border-radius:13px;background:#fff4e9;padding:12px 15px;margin:1rem 0}.exampleline span,.exampleline b{display:block}.exampleline span{font-size:.86rem;color:#604841}.exampleline b{margin-top:5px;color:#824632}
+.shopee-guide .hint p{margin-top:.4em}.shopee-guide .snippet pre{font-size:.9rem;line-height:1.65}
+@media(min-width:650px){.map ol{grid-template-columns:repeat(3,minmax(0,1fr))}.map li{display:grid;align-content:start}.map li:not(:last-child)::after{left:auto;right:-14px;bottom:auto;width:13px;height:0;border-left:0;border-top:2px solid #b5735c}.shopee-guide .realshot{grid-template-columns:1fr 1.8fr}}
+</style><link rel="stylesheet" href="shopee-visual.css"></head>
+<body>
+<main class="page" id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="search" viewbox="0 0 32 32"><circle cx="13" cy="13" r="7"></circle><path d="m18 18 7 7"></path></symbol>
+<symbol id="calc" viewbox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="3"></rect><path d="M11 10h10m-10 6h2m6 0h2m-10 5h2m6 0h2"></path></symbol>
+<symbol id="parcel" viewbox="0 0 32 32"><path d="m16 4 12 6v13l-12 6-12-6V10zm0 12v13M4 10l12 6 12-6M10 7l12 6v5"></path></symbol>
+</defs></svg>
+<header class="hero">
+<div class="minaguide-banner">
+<img alt="" fetchpriority="high" height="720" src="mina-line-banner-scene.webp" width="1280">
+<div class="minaguide-type">
+<div class="minaguide-cap"><svg aria-hidden="true" viewbox="0 0 26 22"><path d="M13 6L3 2v14l10 4 10-4V2L13 6v14" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.2"></path></svg>初心者向け・コピペで進める保存版</div>
+<p>身近な雑貨を、<br>海外へ届ける第一歩</p>
+<span class="minaguide-stamp">みな流</span>
+<h1><span>Shopee海外販売</span><span>5ステップ実践ノート</span></h1>
+<svg aria-hidden="true" class="minaguide-petals" fill="#878e62" viewbox="0 0 190 22"><path d="M7 12q17-8 36-6L24 13q-8-2-17-1m12 0q4 10 14 7-7-6-14-7M28 8Q29 0 40 0q-4 8-12 8M183 12q-17-8-36-6l19 7q8-2 17-1m-12 0q-4 10-14 7 7-6 14-7m-9-4q-1-8-12-8 4 8 12 8"></path><circle cx="95" cy="10" r="1.7"></circle></svg>
+</div>
+</div>
+<p class="intro"><span class="keep">商品探しから出品・発送まで。</span><span class="keep">利益の試算とコピペ指示文つき。</span></p>
+<a class="profile" href="https://www.instagram.com/mina_ai_fukugyo/">
+<img alt="" height="48" src="mina-avatar.png" width="48">
+<span><small>AI×SNSで在宅収入を叶える主婦</small><strong>みな</strong> <span class="handle">@mina_ai_fukugyo</span></span>
+</a>
+</header>
+<section aria-labelledby="benefits-title" class="section benefits restored-panel" id="line-benefits">
+<p class="eyebrow book-kicker">ノウハウを凝縮した限定デジタルブック</p>
+<h2 id="benefits-title">『AIマネタイズの教科書』</h2>
+<p class="book-invite"><span class="phrase">公式LINEに</span><wbr></wbr><span class="phrase">お友だち登録して</span><wbr></wbr><span class="phrase">いただいた方限定で</span><br>無料プレゼント中🎁</p>
+<a aria-label="公式LINEで無料で受け取る" class="line-banner" href="https://mimatsu037.github.io/line-link/"><img alt="AIマネタイズの教科書｜公式LINEで無料で受け取る" src="line-benefits-cta.jpg"></a>
+<div class="benefit-list legacy-chapters">
+<h3>📖 教科書の中身を少しだけご紹介！</h3>
+<ul>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="4"></circle><path d="M12 12l8-8"></path></svg><span>第一章: いま一番始めやすいAIマネタイズ手法</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"></path></svg><span>第二章: ChatGPT収益化プロンプト</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg><span>第三章: AIマネタイズ神テンプレート</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 7a4 4 0 0 0-4 5l-5 5 2 2 5-5a4 4 0 0 0 5-4l-3 2-2-2z"></path></svg><span>第四章: マネタイズのための生成AIツール3選</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4v16h16M7 15l4-5 3 2 5-6m-4 0h4v4"></path></svg><span>第五章: AI×SNSで収益を生むリアル事例</span></li>
+</ul>
+</div>
+<p class="book-summary">150万円の損失からようやく掴み取った、<br><span class="phrase">「寝かしつけ後の30分が</span><wbr></wbr><span class="phrase">"収入を生む時間"に変わる</span><wbr></wbr><span class="phrase">実践マニュアル」を</span><wbr></wbr><span class="phrase">一冊に詰め込みました。</span></p>
+<aside class="after">
+<span class="eyebrow book-support-tag">特別企画</span>
+<h3>希望者限定『AI収益化サポート会』の実施</h3>
+<p><span class="phrase">LINE読者様限定で、</span><wbr></wbr><span class="phrase">お家で安全に進められる</span><wbr></wbr><span class="phrase">特別なサポート会を</span><wbr></wbr><span class="phrase">ご案内しています🌱</span></p>
+</aside>
+</section>
+<section aria-labelledby="worries-title" class="section worries restored-panel edited-worries">
+<h2 id="worries-title">こんなお悩みありませんか？</h2>
+<ul>
+<li><span aria-hidden="true">😰</span><p>スーパーの買い物で値上げにため息。<br><strong>毎月のやりくりがしんどい…</strong></p></li>
+<li><span aria-hidden="true">😰</span><p><span class="soft-line">「子どもの将来の選択肢を</span><br><span class="soft-line">広げたい」でも、</span><br><strong><span class="phrase">働きに出る</span><wbr></wbr><span class="phrase">まとまった時間はない</span></strong></p></li>
+<li><span aria-hidden="true">😰</span><p><span class="soft-line"><span class="phrase">在宅ワークに</span><wbr></wbr><span class="phrase">興味はあるけど、</span></span><br><span class="soft-line"><strong>特別なスキルがないから無理</strong></span><br><span class="soft-line">だと思っている</span></p></li>
+</ul>
+<p>物価は上がるのに、使えるお金は増えない。<br><span class="soft-line">変わりたいと願いつつ、忙しさに追われて</span><br><span class="soft-line"><strong>「何も変わらないまま1年が過ぎる」</strong>…</span><br>実はこれ、一番もったいない状態なんです。</p>
+<figure class="mina-scene mina-phone mina-photo-phone"><img alt="明るい室内でスマートフォンを手にするイメージ" decoding="async" height="575" loading="lazy" src="mina-light-phone.webp" width="1350"></figure>
+</section>
+<section aria-labelledby="story-title" class="section story">
+<div class="story-card">
+<img alt="MY STORY 私もずっと、仕方ないと思っていました。" src="my-story-banner.png">
+<h2 id="story-title"><span class="keep">私も、家事と育児で</span><span class="keep">一日が終わっていました</span></h2>
+<p><span class="phrase">専業主婦の頃は、</span><wbr></wbr><span class="phrase">自分の欲しいものを</span><wbr></wbr><span class="phrase">買うにも</span><wbr></wbr><span class="phrase">夫に遠慮して、</span><wbr></wbr><span class="phrase">つい我慢していました。</span></p>
+<p><span class="phrase">自分でも</span><wbr></wbr><span class="phrase">収入を作りたくて、</span><wbr></wbr><span class="phrase">物販やハンドメイド、</span><wbr></wbr><span class="phrase">ポスティングにも挑戦。</span><br><span class="phrase">それでも、</span><wbr></wbr><span class="phrase">時間をかけた分だけ</span><wbr></wbr><span class="phrase">結果が出るわけでは</span><wbr></wbr><span class="phrase">ありませんでした。</span></p>
+<p><span class="phrase">AIも最初は、</span><wbr></wbr><span class="phrase">子どもの夜泣きを</span><wbr></wbr><span class="phrase">相談するくらい。</span><br><span class="phrase">少しずつ</span><wbr></wbr><span class="phrase">使い方を覚えて、</span><wbr></wbr><span class="phrase">暮らしの合間にできる</span><wbr></wbr><span class="phrase">仕事を増やしました。</span></p>
+<p>だから、初めてのことでも、何から手をつければいいか分かる形で届けたい。<br>今回は、身近な雑貨を海外で販売する前に見る数字と、出品から発送までの順番をまとめました。</p>
+<p class="story-callout">家にある小さな雑貨を1つ選んで、海外でいくらで出品されているか調べてみよう。</p>
+</div>
+</section>
+<div class="upwork-flow shopee-guide"><nav aria-label="目次" class="toc"><a href="#research">商品探し</a><a href="#profit">利益の計算</a><a href="#setup">出店準備</a><a href="#listing">出品と翻訳</a><a href="#shipping">発送</a><a href="#check">最終チェック</a></nav>
+<section aria-labelledby="intro" class="section"><div class="step">まず知っておきたいこと</div><h2 id="intro">海外販売、何から始める？</h2><p>最初は売る前に、雑貨を1つ調べるところから。</p><figure class="picture-flow" aria-label="海外販売の全体像"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="36" y="18" width="50" height="76" rx="10" fill="#56392f"/><rect x="40" y="24" width="42" height="64" rx="6" fill="#fffaf4"/><rect x="46" y="32" width="30" height="7" rx="6" fill="#f6dcd0"/><rect x="45" y="48" width="30" height="26" rx="6" fill="#f6dcd0"/><circle cx="80" cy="65" r="18" fill="#fffaf4"/><circle cx="80" cy="65" r="11" fill="#aec4ac"/><path d="m92 79 12 13" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>相場を探す</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="31" y="21" width="53" height="69" rx="8" fill="#f6dcd0"/><rect x="39" y="30" width="37" height="13" rx="3" fill="#fffaf4"/><rect x="40" y="52" width="7" height="6" rx="2" fill="#e7a284"/><rect x="52" y="52" width="7" height="6" rx="2" fill="#e7a284"/><rect x="64" y="52" width="7" height="6" rx="2" fill="#e7a284"/><rect x="40" y="63" width="7" height="6" rx="2" fill="#e7a284"/><rect x="52" y="63" width="7" height="6" rx="2" fill="#e7a284"/><rect x="64" y="63" width="7" height="6" rx="2" fill="#e7a284"/><rect x="40" y="74" width="7" height="6" rx="2" fill="#e7a284"/><rect x="52" y="74" width="7" height="6" rx="2" fill="#e7a284"/><rect x="64" y="74" width="7" height="6" rx="2" fill="#e7a284"/><circle cx="91" cy="74" r="12" fill="#f9e6ae"/><path d="M87 69l4 5 4-5 M91 74v6m-5-6h10m-10 3h10" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>利益を出す</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><circle cx="60" cy="55" r="35" fill="#aec4ac"/><path d="M25 55h70M31 39q28 12 58 0M31 72q28-12 58 0M60 20c-25 19-25 51 0 70m0-70c25 19 25 51 0 70" fill="none"/><path d="m72 39 32-17-14 25-5-9z" fill="#f6dcd0"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>海外へ届ける</b></li></ol></figure><p>Shopeeは東南アジアや台湾などで使われる通販モール。<a href="https://shopee.jp/start/">Shopee Japanの出店案内</a>から、日本からの越境販売を申し込めます。</p><figure class="wide-photo"><img src="shopee-example-intro.webp" alt="みなが出品候補のポーチを選ぶ場面の生成イメージ" loading="lazy" decoding="async" width="1440" height="1080"></figure></section>
+<section id="research" class="section"><div class="step">STEP 1</div><h2>候補を1つ、買う前に調べる</h2><figure class="picture-flow" aria-label="買う前のリサーチ"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="25" y="28" width="69" height="53" rx="9" fill="#f6dcd0"/><path d="M37 62c0-25 17-25 17-4s18 21 18 0-4-10 6-16" fill="none"/><rect x="43" y="51" width="7" height="13" rx="2" fill="#e7a284"/><rect x="63" y="59" width="8" height="13" rx="2" fill="#aec4ac"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>雑貨を選ぶ</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="18" y="26" width="80" height="61" rx="6" fill="#fffaf4"/><path d="M18 38h80" fill="none"/><circle cx="25" cy="32" r="1" fill="#e7a284"/><circle cx="31" cy="32" r="1" fill="#aec4ac"/><rect x="29" y="44" width="48" height="12" rx="6" fill="#f6dcd0"/><circle cx="83" cy="69" r="16" fill="#f9e6ae"/><circle cx="83" cy="69" r="9" fill="#fffaf4"/><path d="m94 81 11 11" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>現地で探す</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M20 26h23l10 11-10 11H20z" fill="#f9e6ae"/><circle cx="44" cy="37" r="2" fill="#fffaf4"/><path d="M40 48h23l10 11-10 11H40z" fill="#f9e6ae"/><circle cx="64" cy="59" r="2" fill="#fffaf4"/><path d="M62 71h23l10 11-10 11H62z" fill="#f9e6ae"/><circle cx="86" cy="82" r="2" fill="#fffaf4"/><circle cx="103" cy="30" r="13" fill="#aec4ac"/><path d="M97 30l4 4 8-9" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>3件比べる</b></li></ol></figure><p>同じサイズ・入り数の商品を、送料込みで比較。販売数やレビューも表示されていればチェック。<br>※ 掲載価格は実際に売れた価格とは別です。</p><div class="hint"><strong>仕入れる前に、ここを確認</strong><p>ダイソーネットストアは、<a href="https://jp.daisonet.com/policies/terms-of-service">転売目的の購入に関する規定</a>があります。<br>再販売できる仕入れ先を選んでね。</p><a href="https://shopee.jp/column/shopee-restricted-products-selling-guide/">販売先の規制・配送ルールを見る</a></div></section>
+<section id="profit" class="section"><div class="step">STEP 2</div><h2>売る前に、1個分を計算する</h2><figure class="picture-flow" aria-label="架空の計算例：売値980円から費用743円を引くと利益237円"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M28 38h23l10 11-10 11H28z" fill="#f9e6ae"/><circle cx="52" cy="49" r="2" fill="#fffaf4"/><circle cx="83" cy="67" r="12" fill="#f9e6ae"/><path d="M79 62l4 5 4-5 M83 67v6m-5-6h10m-10 3h10" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>売値 980円</b></li><li class="flow-arrow" aria-hidden="true">−</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M25 49l22-11 23 11v26l-23 11-22-11z" fill="#e7a284"/><path d="M25 49l22 11 23-11 M47 60v26 M35 44l23 11" fill="none"/><circle cx="83" cy="79" r="12" fill="#f9e6ae"/><path d="M79 74l4 5 4-5 M83 79v6m-5-6h10m-10 3h10" fill="none"/><circle cx="90" cy="55" r="12" fill="#f9e6ae"/><path d="M86 50l4 5 4-5 M90 55v6m-5-6h10m-10 3h10" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>費用 743円</b></li><li class="flow-arrow" aria-hidden="true">＝</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="28" y="40" width="68" height="42" rx="8" fill="#aec4ac"/><rect x="74" y="51" width="25" height="18" rx="4" fill="#fffaf4"/><circle cx="51" cy="36" r="12" fill="#f9e6ae"/><path d="M47 31l4 5 4-5 M51 36v6m-5-6h10m-10 3h10" fill="none"/><circle cx="83" cy="60" r="2" fill="#e7a284"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>利益 237円</b></li></ol></figure><figure class="wide-photo"><img src="shopee-example-cost.webp" alt="みながポーチの費用を電卓で計算する場面の生成イメージ" loading="lazy" decoding="async" width="1440" height="1080"></figure><p class="visual-note">※ 金額は計算例です</p><p>金額を円にそろえて入力すると、利益と赤字を避ける価格が出るよ。</p><form id="calcform" novalidate><div class="fields">
+<label class="field">販売価格（円）<input name="price" type="number" min="0" step="1" inputmode="numeric" value="980" required></label>
+<label class="field">仕入れ（円）<input name="cost" type="number" min="0" step="1" inputmode="numeric" value="165" required></label>
+<label class="field">国内送料（円）<input name="domestic" type="number" min="0" step="1" inputmode="numeric" value="120" required></label>
+<label class="field">国際送料の自己負担（円）<input name="world" type="number" min="0" step="1" inputmode="numeric" value="240" required></label>
+<label class="field">梱包費（円）<input name="pack" type="number" min="0" step="1" inputmode="numeric" value="45" required></label>
+<label class="field">その他の費用（円）<input name="other" type="number" min="0" step="1" inputmode="numeric" value="35" required></label>
+<label class="field">売価にかかる手数料（％）<input name="fee" type="number" min="0" max="99.99" step="any" inputmode="decimal" value="14" required></label>
+<label class="field">目標利益（円）<input name="goal" type="number" min="0" step="1" inputmode="numeric" value="200" required></label>
+</div><div class="results" aria-live="polite"><output id="earn">1個あたりの想定利益：237円</output><strong id="floor">赤字を避ける目安：704円以上</strong><output id="target">目標利益を残す目安：937円以上</output></div><button type="reset" class="secondary">入力例に戻す</button></form>
+<p class="foot">手数料は切り上げ。<br>固定額の手数料、割引・為替や返品などの見込みは、重複しないよう「その他」に入れてね。<br>送料・料率・為替などは、<a href="https://shopee.jp/column/pricing/">公式案内</a>とセラーセンターで確認してね。</p></section>
+<section id="setup" class="section"><div class="step">STEP 3</div><h2>最初に販売する国を1つ決める</h2><figure class="picture-flow" aria-label="出店準備の流れ"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="35" y="22" width="51" height="67" rx="6" fill="#fffaf4"/><rect x="45" y="31" width="31" height="10" rx="6" fill="#f6dcd0"/><path d="M46 53h26m-26 10h18m-18 10h22" fill="none"/><circle cx="88" cy="77" r="13" fill="#aec4ac"/><path d="M82 77l4 4 8-9" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>申し込む</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="27" y="42" width="67" height="45" rx="3" fill="#fffaf4"/><path d="M21 44l10-19h58l10 19z" fill="#e7a284"/><path d="M42 25l-6 19m42-19 6 19" fill="none"/><rect x="38" y="56" width="23" height="17" rx="2" fill="#f6dcd0"/><rect x="70" y="55" width="14" height="32" rx="2" fill="#aec4ac"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>店舗を設定</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="22" y="35" width="60" height="43" rx="6" fill="#aec4ac"/><path d="M22 48h60" fill="none"/><circle cx="85" cy="69" r="12" fill="#f9e6ae"/><path d="M81 64l4 5 4-5 M85 69v6m-5-6h10m-10 3h10" fill="none"/><path d="M40 65h12m-4-4 4 4-4 4" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>入金先を登録</b></li></ol></figure><p class="hint">公式案内では、出店時に30日以内の5商品以上の登録が必要です。<br>締切は開設案内で確認してね。</p><p><a href="https://shopee.jp/start/">出店の申し込み</a> ・ <a href="https://shopee.jp/column/shipping_payment/">売上の受け取り方</a></p></section>
+<section id="listing" class="section"><div class="step">STEP 4</div><h2>写真と説明を用意して出品</h2><figure class="picture-flow" aria-label="出品の流れ"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="22" y="42" width="76" height="43" rx="8" fill="#f6dcd0"/><path d="M38 42l7-11h27l7 11" fill="#e7a284"/><circle cx="60" cy="63" r="14" fill="#fffaf4"/><circle cx="60" cy="63" r="8" fill="#aec4ac"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>写真を撮る</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="29" y="24" width="58" height="66" rx="6" fill="#fffaf4"/><path d="M39 40h35m-35 11h35m-35 11h23" fill="none"/><path d="M66 74l28-28 7 7-28 28-11 4z" fill="#e7a284"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>説明を書く</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="21" y="29" width="78" height="54" rx="6" fill="#fffaf4"/><path d="M21 41h78" fill="none"/><circle cx="28" cy="35" r="1" fill="#e7a284"/><circle cx="34" cy="35" r="1" fill="#aec4ac"/><rect x="28" y="47" width="24" height="24" rx="6" fill="#f6dcd0"/><path d="M59 49h30m-30 10h24m-24 10h16" fill="none"/><circle cx="95" cy="79" r="13" fill="#aec4ac"/><path d="M89 79l4 4 8-9" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>出品する</b></li></ol></figure><figure class="wide-photo"><img src="shopee-example-listing.webp" alt="みながスマートフォンで出品用のポーチを撮る場面の生成イメージ" loading="lazy" decoding="async" width="1440" height="1080"></figure><p>原産国やサイズは、確認できた情報だけを書こう。</p><p><a href="https://shopee.jp/opening/step5/">公式の商品登録手順を見る</a></p><div class="snippet" id="prompt1"><div class="sn-head"><strong>商品説明の下書きをつくる</strong><button type="button" data-copy="p1" class="copy">指示文をコピー</button></div><details><summary>指示文の中身を見る</summary><pre id="p1">次の確認済みメモから、Shopeeで使う商品説明の下書きを［出品先で使う言語］で書いて。
+
+商品名・色・入り数：［　］
+実測サイズ・素材：［　］
+パッケージで確認した用途と注意事項：［　］
+原産国：［表示どおり／不明］
+
+「商品タイトル」「内容物と仕様」「用途・注意事項」の順に短くまとめて。メモにない性能、素材、原産国は足さないで。入力が空欄または不明の項目は出品文に入れず、最後に「出品前に確認すること」として分けて。確認用に日本語訳も添えて。</pre></details></div>
+<div class="snippet" id="prompt2"><div class="sn-head"><strong>海外のお客さまへの返信を整える</strong><button type="button" data-copy="p2" class="copy">指示文をコピー</button></div><details><summary>指示文の中身を見る</summary><pre id="p2">Shopeeのお客さまから来た質問を、日本語で一文にまとめてから、相手と同じ言語で返信の下書きを書いて。
+
+質問：［名前・住所・注文番号を除いて貼る］
+私が確認できた事実：［在庫数や、発送できるかなど］
+
+確認できたことだけを答えて、到着日・値引き・返金を勝手に約束しないで。答えに必要な情報が足りなければ返信を断定せず、「先に確認すること」を出して。送信前に読めるよう、返信案の日本語訳も添えて。</pre></details></div>
+<p id="copy-status" role="status" class="muted"></p></section>
+<section id="shipping" class="section"><div class="step">STEP 5</div><h2>注文が来たら、期限を見て発送</h2><figure class="picture-flow" aria-label="発送の流れ"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="35" y="19" width="50" height="76" rx="10" fill="#56392f"/><rect x="39" y="25" width="42" height="64" rx="6" fill="#fffaf4"/><rect x="45" y="33" width="30" height="7" rx="6" fill="#f6dcd0"/><rect x="45" y="50" width="29" height="21" rx="6" fill="#f6dcd0"/><path d="M51 56h16m-16 7h10" fill="none"/><circle cx="84" cy="75" r="13" fill="#aec4ac"/><path d="M78 75l4 4 8-9" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>注文確認</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M36 47l22-11 23 11v26l-23 11-22-11z" fill="#e7a284"/><path d="M36 47l22 11 23-11 M58 58v26 M46 42l23 11" fill="none"/><path d="m46 42 12 6 23-11" fill="#f9e6ae"/><rect x="63" y="64" width="12" height="8" rx="1" fill="#fffaf4"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>検品・梱包</b></li><li class="flow-arrow" aria-hidden="true">→</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="none" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="19" y="36" width="55" height="38" rx="5" fill="#e7a284"/><path d="M74 49h14l15 12v13H74z" fill="#aec4ac"/><circle cx="40" cy="76" r="8" fill="#56392f"/><circle cx="88" cy="76" r="8" fill="#56392f"/><circle cx="40" cy="76" r="3" fill="#fffaf4"/><circle cx="88" cy="76" r="3" fill="#fffaf4"/><path d="M12 49h18m-22 10h17m-12 10h7" fill="none"/><path d="M15 37v8m-4-4h8m77 49v8m-4-4h8" fill="none"/></svg><b>指定先へ発送</b></li></ol></figure><p>宛先と締切は注文画面で確認。Shopeeの物流サービスを使う場合は、指定の国内拠点へ。</p><p class="hint">在庫を確保できない商品は、在庫ありにしない。<br>レシートと送料・手数料の記録も残してね。</p><p><a href="https://shopee.jp/column/shipping_payment/">公式の発送・入金の手順を見る</a></p></section>
+<section id="check" class="section"><h2>出品前の5つのチェック</h2><div class="check">
+<label><input type="checkbox"> 仕入れ先の再販売条件と販売先の規制を確認した</label><label><input type="checkbox"> 自撮影か、使用許可のある写真を用意した</label><label><input type="checkbox"> 送料・手数料を入れて利益を試算した</label><label><input type="checkbox"> 在庫数、重量、期限を確認した</label><label><input type="checkbox"> 商品の説明を読み返し、原産国や数量に誤りがない</label></div><p class="hint"><strong>今日の一歩：</strong>家にある雑貨を1つ選んで、現地の似た商品を探そう。</p></section>
+</div><section aria-labelledby="honest-title" class="section honest-restored">
+<h2 id="honest-title">⚠️ 正直にお伝えします。</h2>
+
+
+
+
+
+
+<p>現地で商品が見つかっても、自分の仕入れ条件で利益が残るかは別。<br>家事や育児の合間に進めるなら、最初は期限内に準備して発送できる商品から。仕入れは焦らず、候補を1つ調べるところから始めてみてね。</p><div class="restored-box honest-story">
+<h3>💔 実は私も、大失敗だらけでした</h3>
+<p><span>私自身、過去に自己流で</span><span>副業に手を出し、なんと</span><strong class="honest-amount">150万円ものお金を失う</strong><span>という痛い経験をしています。</span></p>
+<p><span>「私には才能がないんだ…」と</span><span>お布団の中で一人泣いた夜は</span><span>数え切れません。</span></p>
+<p><span>そこから必死に試行錯誤し、</span><span>ようやく見つけたのが</span><strong><span>「AIを賢く活用し、</span><span>手堅くお家で収入を作るための</span></strong><span><b>『実践ノウハウと神テンプレート』」</b>でした。</span></p>
+<p><span>私と今のあなたの違いは、</span><span>才能ではありません。</span><strong><span>「型を知っているかどうか、</span><span>失敗を避けるコツを知っているかどうか」</span></strong><span>という部分が大きいと感じています。</span></p>
+</div></section>
+<section aria-labelledby="final-benefits-title" class="section benefits restored-panel final-offer">
+<p class="eyebrow">👑 無料で今すぐ手に入る 👑</p>
+<p class="eyebrow book-kicker">ノウハウを凝縮した限定デジタルブック</p>
+<h2 id="final-benefits-title">『AIマネタイズの教科書』</h2>
+<p class="book-invite"><span class="phrase">公式LINEに</span><wbr></wbr><span class="phrase">お友だち登録して</span><wbr></wbr><span class="phrase">いただいた方限定で</span><br>無料プレゼント中🎁</p>
+<a aria-label="公式LINEで無料で受け取る" class="line-banner" href="https://mimatsu037.github.io/line-link/"><img alt="AIマネタイズの教科書｜公式LINEで無料で受け取る" src="line-benefits-cta.jpg"></a>
+<div class="benefit-list legacy-chapters">
+<h3>📖 教科書の中身を少しだけご紹介！</h3>
+<ul>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="4"></circle><path d="M12 12l8-8"></path></svg><span>第一章: いま一番始めやすいAIマネタイズ手法</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"></path></svg><span>第二章: ChatGPT収益化プロンプト</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg><span>第三章: AIマネタイズ神テンプレート</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 7a4 4 0 0 0-4 5l-5 5 2 2 5-5a4 4 0 0 0 5-4l-3 2-2-2z"></path></svg><span>第四章: マネタイズのための生成AIツール3選</span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4v16h16M7 15l4-5 3 2 5-6m-4 0h4v4"></path></svg><span>第五章: AI×SNSで収益を生むリアル事例</span></li>
+</ul>
+</div>
+<p class="book-summary">150万円の損失からようやく掴み取った、<br><span class="phrase">「寝かしつけ後の30分が</span><wbr></wbr><span class="phrase">"収入を生む時間"に変わる</span><wbr></wbr><span class="phrase">実践マニュアル」を</span><wbr></wbr><span class="phrase">一冊に詰め込みました。</span></p>
+<aside class="after">
+<span class="eyebrow book-support-tag">特別企画</span>
+<h3>希望者限定『AI収益化サポート会』の実施</h3>
+<p><span class="phrase">LINE読者様限定で、</span><wbr></wbr><span class="phrase">お家で安全に進められる</span><wbr></wbr><span class="phrase">特別なサポート会を</span><wbr></wbr><span class="phrase">ご案内しています🌱</span></p>
+</aside>
+<a class="final-line-button" href="https://mimatsu037.github.io/line-link/">
+<strong>💬 公式LINEで無料で受け取る</strong>
+<span>※配布は期間限定です。お早めにお受け取りください</span>
+</a>
+<p class="note">※AIの進化に合わせて内容は今後アップデートする場合があります。<br>無料配布の内容・条件は予告なく変更されることがあります。</p>
+</section>
+<section aria-labelledby="openchat-title" class="section openchat" id="openchat">
+<p class="eyebrow">Instagramだけでは伝えきれない</p>
+<h2 id="openchat-title"><span class="keep">AI×SNSの話を、</span><span class="keep">もっと詳しく</span></h2>
+<p class="openchat-name"><span class="keep">無料オープンチャット</span><span class="title-line keep">「みな AI×SNS活用術」</span></p>
+<p class="next-work">日々の気付きやインスタでは伝えきれない話をシェア！</p>
+<div class="benefit-list">
+<h3>オプチャで発信すること</h3>
+<ul>
+<li><span class="keep">AIの使い方・SNSの活用法</span></li>
+<li><span class="keep">おうちワークのはじめ方</span></li>
+<li><span class="keep">実際に試したこと・失敗談</span></li>
+</ul>
+</div>
+<a aria-label="無料オープンチャット みな AI×SNS活用術に参加する" class="line-banner" href="https://line.me/ti/g2/-iZ9LBnhq6PqtsV0tf52ID7_K5QNRmfn5Hqesg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default">
+<img alt="" decoding="async" height="765" loading="lazy" src="openchat-mina-portrait-floral.webp" width="1360">
+</a>
+<p class="note"><span class="keep">画像をタップすると</span><span class="keep">オープンチャットが開きます。</span></p>
+</section>
+<footer><p>このガイドはShopee・ダイソーの公式資料ではありません。販売条件や料金は変わります。収益を保証するものではありません。</p>
+<a href="https://www.instagram.com/mina_ai_fukugyo/">Instagram @mina_ai_fukugyo</a>
+<p>みな｜AI×SNSで在宅収入を叶える主婦</p>
+<p>© 2026 みな. All Rights Reserved.</p>
+</footer>
+</main>
+<a aria-hidden="true" class="sticky-line-link" href="https://mimatsu037.github.io/line-link/" tabindex="-1">公式LINEで5大特典を受け取る<span aria-hidden="true"></span></a>
+<div class="sr-only" id="copy-status" role="status"></div>
+<p id="status" role="status" style="position:absolute;left:-9999px"></p><script>
+const form=document.querySelector('#calcform'), yen=n=>n.toLocaleString('ja-JP')+'円';
+const values=['price','cost','domestic','world','pack','other','fee','goal'];
+function calculate(){
+  const inputs=values.map(key=>form.elements[key]); const [price,cost,domestic,world,pack,other,fee,goal]=inputs.map(i=>i.valueAsNumber);
+  const e=document.querySelector('#earn'),f=document.querySelector('#floor'),g=document.querySelector('#target');
+  if(inputs.some(i=>!i.validity.valid||!Number.isFinite(i.valueAsNumber))){
+    e.textContent='すべての費用を入力してね。手数料は100％未満です。';f.textContent='';g.textContent='';return;
+  }
+  const fixed=cost+domestic+world+pack+other, rate=fee/100;
+  const up=n=>Math.ceil(n-1e-8);
+  e.textContent='1個あたりの想定利益：'+yen(price-fixed-up(price*rate));
+  f.textContent='赤字を避ける目安：'+yen(up(fixed/(1-rate)))+'以上';
+  g.textContent='目標利益を残す目安：'+yen(up((fixed+goal)/(1-rate)))+'以上';
+}
+form.addEventListener('input',calculate);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>requestAnimationFrame(calculate));calculate();
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const status=document.querySelector('#copy-status'), target=document.getElementById(b.dataset.copy);
+  try{await navigator.clipboard.writeText(target.textContent);b.textContent='コピーしました';status.textContent='指示文をコピーしました。';setTimeout(()=>b.textContent='指示文をコピー',2200);}
+  catch{const range=document.createRange();range.selectNodeContents(target);const s=window.getSelection();s.removeAllRanges();s.addRange(range);status.textContent='指示文を選択しました。メニューからコピーできます。';}
+});
+</script></body></html>
